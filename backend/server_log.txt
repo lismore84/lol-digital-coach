@@ -1,0 +1,19 @@
+Starting uvicorn...
+INFO:     Started server process [352404]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:3583 - "GET /api/v1/champions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6393 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6397 - "POST /api/v1/predict/composition HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7121 - "GET /api/v1/champions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12223 - "GET /api/v1/champions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4874 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9231 - "GET /api/v1/champions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7871 - "POST /api/v1/predict/slot HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10146 - "POST /api/v1/predict/composition?top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7739 - "POST /api/v1/predict/full-bp?side=blue&blue_bans%5B%5D=aatrox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13595 - "GET /api/v1/champions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3555 - "GET /api/v1/champions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2504 - "POST /api/v1/predict/slot HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8093 - "POST /api/v1/predict/composition?top_k=10 HTTP/1.1" 200 OK
